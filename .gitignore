@@ -1,0 +1,7 @@
+fonts/
+__pycache__/
+.venv/
+.DS_Store
+.env
+raw/
+*.zip
